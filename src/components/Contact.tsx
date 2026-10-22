@@ -15,7 +15,7 @@ const contacts = [
   },
   {
     name: "Ave Kartau",
-    phone: "+372 51 86 998",
+    phone: null,
     email: "ave@lltrading.ee",
   },
   {
