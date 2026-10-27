@@ -1,4 +1,5 @@
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 const monthlyPrices = [
   ["0–25", "55,00 €"],
@@ -233,49 +234,7 @@ export default function HinnakiriPage() {
         </div>
       </section>
 
-      {/* footer */}
-      <footer className="border-t border-[#111111]/15 px-5 py-8 md:px-12 md:py-10 lg:px-16">
-        <div className="grid gap-6 md:grid-cols-[1fr_auto_1fr] md:items-center">
-          <div>
-            <a
-              href="/"
-              className="font-clearface text-base tracking-[0.04em] transition-opacity hover:opacity-60"
-            >
-              <span className="text-[#D32F2F]">LL</span> TRADING OÜ
-            </a>
-            <p className="mt-2 font-inter text-[9px] text-[#111111]/55">
-              Raamatupidamisteenused alates 1997
-            </p>
-          </div>
-
-          <nav
-            aria-label="Jaluse navigatsioon"
-            className="flex flex-wrap gap-x-5 gap-y-3 font-inter text-[9px] uppercase tracking-[0.08em]"
-          >
-            <a href="/#services" className="transition-colors hover:text-[#D32F2F]">
-              Teenused
-            </a>
-            <a href="/#news" className="transition-colors hover:text-[#D32F2F]">
-              Uudised
-            </a>
-            <a href="/#experience" className="transition-colors hover:text-[#D32F2F]">
-              Meist
-            </a>
-            <a href="/hinnakiri" className="text-[#D32F2F]">
-              Hinnakiri
-            </a>
-            <a href="/#contact" className="transition-colors hover:text-[#D32F2F]">
-              Kontakt
-            </a>
-          </nav>
-
-          <p className="font-inter text-[9px] text-[#111111]/55 md:text-right">
-            Pärnu, Eesti
-            <br />
-            © {new Date().getFullYear()} LL Trading OÜ
-          </p>
-        </div>
-      </footer>
+      <Footer/>
     </main>
   );
 }

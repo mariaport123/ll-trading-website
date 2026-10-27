@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import ContactForm from "@/components/ContactForm";
+import Footer from "@/components/Footer";
 
 const contacts = [
   {
@@ -99,11 +100,20 @@ export default function KontaktPage() {
               ))}
             </div>
 
-            <p className="mt-6 font-inter text-[11px] leading-[1.7] text-[#111111]/55 sm:text-xs">
-              LL Trading OÜ · Pärnu, Eesti
-              <br />
-              Teenindame ettevõtteid üle Eesti.
-            </p>
+            <div className="mt-6 font-inter text-[11px] leading-[1.7] text-[#111111]/55 sm:text-xs">
+              <p>LL Trading OÜ</p>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Hommiku+tn+3%2C+80010+P%C3%A4rnu%2C+Estonia"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-colors hover:text-[#D32F2F]"
+              >
+                Hommiku tn 3
+                <br />
+                80010 Pärnu, Estonia
+              </a>
+              <p className="mt-2">Teenindame ettevõtteid üle Eesti.</p>
+            </div>
           </div>
 
           {/* Contact form */}
@@ -117,50 +127,7 @@ export default function KontaktPage() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="border-t border-[#111111]/15 px-5 py-7 sm:px-8 sm:py-8 md:px-12 md:py-10 lg:px-16">
-        <div className="grid min-w-0 gap-7 md:grid-cols-[1fr_auto_1fr] md:items-center md:gap-6">
-          <div>
-            <a
-              href="/"
-              className="font-clearface text-base tracking-[0.04em] transition-opacity hover:opacity-60"
-            >
-              <span className="text-[#D32F2F]">LL</span> TRADING OÜ
-            </a>
-
-            <p className="mt-2 font-inter text-[10px] leading-relaxed text-[#111111]/55">
-              Raamatupidamisteenused alates 1997
-            </p>
-          </div>
-
-          <nav
-            aria-label="Jaluse navigatsioon"
-            className="flex flex-wrap gap-x-5 gap-y-3 font-inter text-[10px] uppercase tracking-[0.08em]"
-          >
-            <a href="/#services" className="transition-colors hover:text-[#D32F2F]">
-              Teenused
-            </a>
-            <a href="/#news" className="transition-colors hover:text-[#D32F2F]">
-              Uudised
-            </a>
-            <a href="/#experience" className="transition-colors hover:text-[#D32F2F]">
-              Meist
-            </a>
-            <a href="/hinnakiri" className="transition-colors hover:text-[#D32F2F]">
-              Hinnakiri
-            </a>
-            <a href="/kontakt" className="text-[#D32F2F]">
-              Kontakt
-            </a>
-          </nav>
-
-          <p className="font-inter text-[10px] leading-[1.7] text-[#111111]/55 md:text-right">
-            Pärnu, Eesti
-            <br />
-            © {new Date().getFullYear()} LL Trading OÜ
-          </p>
-        </div>
-      </footer>
+      <Footer />
     </main>
   );
 }

@@ -44,7 +44,8 @@ export default function Footer() {
 
         {/* Location and copyright */}
         <div className="md:text-right">
-          <p>Pärnu, Eesti</p>
+          <p> Hommiku tn 3, 80010 </p>
+          <p> Pärnu, Estonia </p>
 
           <p className="mt-2 text-[#6D6A65]">
             © {new Date().getFullYear()} LL Trading OÜ
