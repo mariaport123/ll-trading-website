@@ -18,8 +18,9 @@ const clearface = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "LL Trading OÜ",
-  description: "Raamatupidamisteenused alates 1997.",
+  title: "Raamatupidamisteenus Pärnus ja üle Eesti | LL Trading OÜ",
+  description:
+    "LL Trading pakub raamatupidamisteenuseid ettevõtetele alates 1997. aastast. Raamatupidamine, palgaarvestus, maksud ja aastaaruanded Pärnus ning üle Eesti.",
 };
 
 export default function RootLayout({
